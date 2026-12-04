@@ -108,3 +108,4 @@ Your first `.\run.bat` is therefore the first real end-to-end run. If anything f
 | Maven download fails | check internet/proxy; or install Maven and put it on PATH |
 | Tests fail | read the "Tests run" section; the server is intentionally not started |
 | `.\run.bat` blocked in PowerShell | run it as `cmd /c run.bat` (the scripts do not change any security setting) |
+(voting_polling_system folder in 7th sem)
